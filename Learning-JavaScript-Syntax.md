@@ -4,7 +4,7 @@ This document sets out to overcome that problem by laying out a learning path co
 
 This learning path is primarily designed for beginners to JavaScript with the long term goal of building on Bitcoin. With that being said, this document should be helpful to anyone looking to learn JavaScript for more general web development purposes. No assumptions are made regarding prior programming experience, and some resources and skill development milestones may be unnecessary for some learners.
 
-Additionally, this document exists as a larger effort to help people learn to build for themselves on Bitcoin. To see more on this effort, and to find additional learning paths developed to help individuals learn to build for themselves, see the Getting Started Building on BSV document: https://itsadraft.medium.com/getting-started-building-on-bsv-508a2098b55c
+Additionally, this document exists as a larger effort to help people learn to build for themselves on Bitcoin. To see more on this effort, and to find additional learning paths developed to help individuals learn to build for themselves, see the Getting Started Building on BSV document: [The Building on BSV Learning Path](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/The-Building-on-BSV-Learning-Path)
 
 ## The Skill Development Path
 
