@@ -45,17 +45,17 @@ Be thoughtful and purposeful in the schedule you keep, and do your best to pract
 ### Major Milestones
 Below is a series of learning milestones to be able to build a full application using a traditional web development process. It is not necessary for you to reach all milestones, especially when you will be working with a team to build your application. Additionally, Bitcoin enables new “serverless” approaches, and as the ecosystem develops further, the “best” path for learning to build on Bitcoin may look very different than the outline given here.
 
-* JavaScript Syntax [Document: Work In Progress]
-* Testing Your Code [Document: To Be Created]
-* Version Control Systems [Document: To Be Created]
-* Basic Front-end: Simple Web Applications [Document: To Be Created]
-* Basic Back-end: NodeJS [Document: To Be Created]
-* Intermediate Back-end: Express [Document: To Be Created]
-* Intermediate Back-end: Databases [Document: To Be Created]
-* Intermediate Front-end: Frameworks [Document: To Be Created]
-* Designing an Application [Document: To Be Created]
-* Building With a Team [Document: To Be Created]
-* Advanced: Integrating Bitcoin [Document: Work In Progress]
+* [Learning JavaScript Syntax](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax) [WIP]
+* Testing Your Code 
+* Version Control Systems 
+* Basic Front-end: Simple Web Applications 
+* Basic Back-end: NodeJS 
+* Intermediate Back-end: Express 
+* Intermediate Back-end: Databases 
+* Intermediate Front-end: Frameworks 
+* Designing an Application 
+* Building With a Team 
+* [Integrating BSV Into Your Application](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Integrating-BSV-Into-Your-Application) [WIP]
 
 Each milestone deserves to be broken down into their own learning paths, with resources dedicated to skills that comprise each major milestone. In time, we hope to release such materials.
 
