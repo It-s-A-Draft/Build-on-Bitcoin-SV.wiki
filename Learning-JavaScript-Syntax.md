@@ -1,0 +1,49 @@
+One of the biggest stumbling blocks for beginners to programming is that they don’t know enough about programming to know what a good learning resource for programming actually looks like. As a result, most self-driven learners spend much of their time shooting in the dark to find resources that work for them.
+
+This document sets out to overcome that problem by laying out a learning path consisting of curated resources to help learners reach critical skill development milestones.
+
+This learning path is primarily designed for beginners to JavaScript with the long term goal of building on Bitcoin. With that being said, this document should be helpful to anyone looking to learn JavaScript for more general web development purposes. No assumptions are made regarding prior programming experience, and some resources and skill development milestones may be unnecessary for some learners.
+
+Additionally, this document exists as a larger effort to help people learn to build for themselves on Bitcoin. To see more on this effort, and to find additional learning paths developed to help individuals learn to build for themselves, see the Getting Started Building on BSV document: https://itsadraft.medium.com/getting-started-building-on-bsv-508a2098b55c
+
+## The Skill Development Path
+
+### Major Milestones
+These milestones are generally organized in order of beginner resources to intermediate resources, however, due to the nature of programming, it can often be helpful to take lessons in a different order. As such, we generally recommend that you start at the top and work your way down, but if you get stuck, feel free to move on to another milestone and return at a later time.
+
+Many resources will also assume knowledge about certain milestones out of the order they are provided in below. If you encounter this, it is often best to continue working with the same resource if you can, and if you get stuck, to look for earlier resources by the same author or provider to see how they introduce the topic they assume as a prerequisite for the current skill.
+
+In many cases, it is best to just follow along with the lesson even if you don’t understand what is being done.
+
+* What is programming?
+* JavaScript Statements
+* Comments
+* Basic Operations
+* Variables
+* Strings
+* Arrays
+* Comparison Operations
+* Functions
+* Conditionals — If, Else, Else if
+* Objects
+* Loops
+
+[The above milestones to be revised and further developed]
+
+[Sections to come for each skill milestone from above, with specific resources linked under each milestone… Milestones to be linked to each section.]
+
+## Helpful Resources
+
+### Self-directed Lessons:
+freecodecamp.org
+Made for beginners, focused on syntax. Lessons are short, with short skill tests at the end of each lesson.
+https://www.freecodecamp.org/
+
+w3schools.com
+Made for beginners, focused on syntax. Like freecodecamp.org, lessons are short, with short skills tests at the end of each lesson.
+https://www.w3schools.com/js/
+
+### Video Courses:
+Code! Programming with p5.js
+Made for beginners, focused on JavaScript syntax. Consists of short videos, and is built around programming with the p5.js library.
+https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA
