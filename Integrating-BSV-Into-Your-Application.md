@@ -17,7 +17,7 @@ For the purposes of this guide, we will be focusing on four specific tools that 
 * [NEED A READING FROM THE CHAIN TOOL]
 * [NEED WALLET/PAYMENTS INTEGRATIONS]
 
-These tools are all programmed in JavaScript, or TypeScript, making them accessible to anyone following the broader It’s A Draft! builder’s guide.
+These tools are all programmed in JavaScript, or TypeScript, making them accessible to anyone following our complete [Building on BSV Learning Path](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/The-Building-on-BSV-Learning-Path)
 
 ### BSV.js Library
 
