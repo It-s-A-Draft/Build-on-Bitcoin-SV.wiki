@@ -21,7 +21,7 @@ These tools are all programmed in JavaScript, or TypeScript, making them accessi
 
 ### BSV.js Library
 
-The BSV.js Library is developed by MoneyButton
+The [BSV.js Library](https://github.com/moneybutton/bsv) is developed by MoneyButton
 
 The BSV.js library provides wallet functionality such as creating a private key, building an associated public/private key pair, and building transactions.
 
@@ -29,7 +29,7 @@ This is a relatively low level library and, while it is very powerful, it is als
 
 ### TxForge.js Library
 
-The TxForge.js Library is developed by Libitx
+The [TxForge.js Library](https://github.com/libitx/txforge) is developed by Libitx
 
 TxForge is an interface to the BSV.js library that enables more intuitive transaction construction, including the creation of “Casts” that define custom or standard transaction types. To be clear, it is possible to do everything TxForge does with BSV.js alone, but TxForge makes life a lot easier for a developer, especially one who is new to building on Bitcoin.
 
@@ -39,7 +39,7 @@ With these, you can build your transaction and return a rawtx, which can be broa
 
 ### TXQ Transaction Storage Queue
 
-The TXQ Transaction Storage Queue application is developed by Matterpool
+The [TXQ Transaction Storage Queue](https://github.com/MatterPool/TXQ) application is developed by Matterpool
 
 TXQ is a transaction management tool designed to be your interface between miners and your application. TXQ stores all transactions you send to it and automatically syncs them with miners to be included in the blockchain. Additionally, all transactions stored in TXQ can be stored with associated metadata that is not a part of the transaction itself, meaning it is not included in the blockchain.
 
