@@ -1,4 +1,5 @@
 ## [Introduction]
+[Intro what a development environment is, and why it's important for programming]
 
 ## For Beginners: Repl.it
 When starting out learning to program, it can be overwhelming just trying to figure out what tools you need to use in order to write code. You might search the internet for guides on getting started, but most of them assume you have already set up a development environment, while almost everything else looks like it was designed for people who have already been programming for years.
