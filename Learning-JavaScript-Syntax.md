@@ -15,19 +15,19 @@ Many resources will also assume knowledge about certain milestones out of the or
 
 In many cases, it is best to just follow along with the lesson even if you don’t understand what is being done to establish "hooks" that you can later connect with as you learn more about programming and JavaScript syntax.
 
-* What is programming?
-* JavaScript Statements
-* Comments
-* Variables
-* Basic Operations
-* Strings
-* Arrays
-* Functions
-* Comparison Operations
-* Conditionals — If, Else, Else if
-* Objects
-* Loops
-* Classes
+* [What is Programming?](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#what-is-programming)
+* [JavaScript Statements](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#javascript-statements)
+* [Comments](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#comments)
+* [Variables](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#variables)
+* [Basic Operations](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#basic-operations)
+* [Strings](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#strings)
+* [Arrays](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#arrays)
+* [Functions](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#functions)
+* [Comparison Operations](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#comparison-operations)
+* [Conditionals — If, Else, Else if](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#conditionals--if-else-else-if)
+* [Objects](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#objects)
+* [Loops](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#loops)
+* [Classes](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#classes)
 
 ### What is programming?
 
