@@ -13,24 +13,60 @@ These milestones are generally organized in order of beginner resources to inter
 
 Many resources will also assume knowledge about certain milestones out of the order they are provided in below. If you encounter this, it is often best to continue working with the same resource if you can, and if you get stuck, to look for earlier resources by the same author or provider to see how they introduce the topic they assume as a prerequisite for the current skill.
 
-In many cases, it is best to just follow along with the lesson even if you don’t understand what is being done.
+In many cases, it is best to just follow along with the lesson even if you don’t understand what is being done to establish "hooks" that you can later connect with as you learn more about programming and JavaScript syntax.
 
 * What is programming?
 * JavaScript Statements
 * Comments
-* Basic Operations
 * Variables
+* Basic Operations
 * Strings
 * Arrays
-* Comparison Operations
 * Functions
+* Comparison Operations
 * Conditionals — If, Else, Else if
 * Objects
 * Loops
+* Classes
 
-[The above milestones to be revised and further developed]
+### What is programming?
 
-[Sections to come for each skill milestone from above, with specific resources linked under each milestone… Milestones to be linked to each section.]
+
+### JavaScript Statements
+
+
+### Comments
+
+
+### Variables
+
+
+### Basic Operations
+
+
+### Strings
+
+
+### Arrays
+
+
+### Functions
+
+
+### Comparison Operations
+
+
+### Conditionals — If, Else, Else if
+
+
+### Objects
+
+
+### Loops
+
+
+### Classes
+
 
 ## Helpful Resources
 
