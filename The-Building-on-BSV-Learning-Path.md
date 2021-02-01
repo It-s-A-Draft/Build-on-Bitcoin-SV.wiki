@@ -71,7 +71,7 @@ Made for beginners, focused on syntax. Lessons are short, with short skill tests
 https://www.freecodecamp.org/
 
 w3schools.com
-Made for beginners, focused on syntax and front-end JavaScript development. Like freecodecamp.org, lessons are short, with short skills tests at the end of each lesson.
+Made for beginners, focused on syntax and front-end JavaScript development. Like freecodecamp.org, lessons are short, with short skills tests at the end of each lesson. While w3schools lessons are high quality, they do assume a background knowledge in HTML and CSS. If you do not have this background knowledge, we recommend starting with freecodecamp.org instead.
 https://www.w3schools.com/js/
 
 ### Video Courses:
