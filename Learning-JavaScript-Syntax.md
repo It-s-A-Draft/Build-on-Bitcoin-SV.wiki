@@ -73,15 +73,15 @@ We also provide additional [helpful resources](https://github.com/It-s-A-Draft/B
 ## Helpful Resources
 
 ### Self-directed Lessons:
-freecodecamp.org
-Made for beginners, focused on syntax. Lessons are short, with short skill tests at the end of each lesson.
+freecodecamp.org  
+Made for beginners, focused on syntax. Lessons are short, with short skill tests at the end of each lesson. We recommend starting with their JavaScript course, "JavaScript Algorithms and Data Structures" Certification as a foundation for building on BSV. In time, their "Responsive Web Design" and "Front End Libraries" Certifications are also very useful for front-end work, while the "APIs and Microservices" Certification is useful for understanding back-end concerns.  
 https://www.freecodecamp.org/
 
-w3schools.com
-Made for beginners, focused on syntax. Like freecodecamp.org, lessons are short, with short skills tests at the end of each lesson.
+w3schools.com  
+Made for beginners, focused on syntax and front-end JavaScript development. Like freecodecamp.org, lessons are short, with short skills tests at the end of each lesson. While w3schools lessons are high quality, they do assume a background knowledge in HTML and CSS. If you do not have this background knowledge, we recommend starting with freecodecamp.org instead.  
 https://www.w3schools.com/js/
 
 ### Video Courses:
-Code! Programming with p5.js
-Made for beginners, focused on JavaScript syntax. Consists of short videos, and is built around programming with the p5.js library.
+Code! Programming with p5.js  
+Made for beginners, focused on JavaScript syntax. Consists of short videos, and is built around programming with the p5.js library.  
 https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA
