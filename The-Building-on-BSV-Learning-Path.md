@@ -28,34 +28,38 @@ Reach out to people who you respect. Connect with them, and develop a relationsh
 
 With these individuals, you can engage in microcollaborations where you share experience, knowledge, and an outside perspective with one another. Sometimes the best way to get past a roadblock is to try to explain your trouble to someone else in a way they’ll understand. That alone may solve the problem, while the right question from your friend can teach you something you’d never think of yourself.
 
+Additionally, joining groups like It's A Draft! where people are investing their time in helping folks opens opportunities to ask for help from people who have walked the path you're on now. They have learned from their experience, and they can help you overcome your roadblocks. They want you to succeed, too!
+
 Foster these relationships, and you will thrive.
 
 ## Planning Your Schedule
 
 We recommend a low barrier to entry, sustainable approach to learning, especially for those with other interests in their lives such as a family or career.
 
-We recommend to target 15 minutes per learning session, and as we develop our learning path, we will recommend resources that fit this 15 minute schedule, with additional longer materials available for those who choose to pursue those opportunities.
+We recommend a target of 15 minutes per learning session, and as we develop our learning path, we will recommend resources that fit this 15 minute schedule, with additional longer materials available for those who choose to pursue those opportunities.
 
-You should feel free to do more than 15 minutes per session, including matching multiple 15 minute targets together back-to-back as you see fit. The ultimate goal isn’t to limit your rate of learning, but to establish a sustainable, repeatable habit for consistent learning. This habit will extend into consistent development when the time comes.
+You should feel free to do more than 15 minutes per session, including matching multiple 15 minute targets together back-to-back as you see fit. The goal isn’t to limit your rate of learning, but to establish a sustainable, repeatable habit for consistent learning. This habit will extend into consistent development when the time comes. Additionally, learning happens best when performed consistently. A single long session of learning every once in a while results in less retention of knowledge and skills than the same amount of time spread over smaller sessions that happen more often.
 
-Be thoughtful and purposeful in the schedule you keep, and do your best to practice at least once a week to retain what you learn over time. Taking time away will inevitably lead you to forget much of what you have learned.
+Be thoughtful and purposeful in the schedule you keep, and do your best to practice at least once a week to retain what you learn over time. Taking time away will inevitably lead to forgetting much of what you have learned.
 
 ## The Skill Development Path
 
 ### Major Milestones
-Below is a series of learning milestones to be able to build a full application using a traditional web development process. It is not necessary for you to reach all milestones, especially when you will be working with a team to build your application. Additionally, Bitcoin enables new “serverless” approaches, and as the ecosystem develops further, the “best” path for learning to build on Bitcoin may look very different than the outline given here.
+Below is a series of learning milestones to be able to build a full application using a traditional web development process. It is not necessary for you to reach all milestones, especially if you will be working with a team to build your application. Additionally, Bitcoin enables new application architectures, and as the ecosystem develops further, the “best” path for learning to build on Bitcoin may look very different than the outline given here.
+
+Again, this learning path is a starting point. It doesn't have to be "the best," it just has to be good enough.
 
 * [Learning JavaScript Syntax](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax) [WIP]
 * Testing Your Code 
 * Version Control Systems 
-* Basic Front-end: Simple Web Applications 
-* Basic Back-end: NodeJS 
-* Intermediate Back-end: Express 
-* Intermediate Back-end: Databases 
-* Intermediate Front-end: Frameworks 
+* Simple Web Applications
+* NodeJS 
+* Express 
+* Databases 
+* Front-end Frameworks 
+* [Integrating BSV Into Your Application](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Integrating-BSV-Into-Your-Application) [WIP]
 * Designing an Application 
 * Building With a Team 
-* [Integrating BSV Into Your Application](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Integrating-BSV-Into-Your-Application) [WIP]
 
 Each milestone deserves to be broken down into their own learning paths, with resources dedicated to skills that comprise each major milestone. In time, we hope to release such materials.
 
@@ -63,11 +67,11 @@ For the time being, the following resources are great starting points, and we wi
 
 ### Lessons:
 freecodecamp.org
-Made for beginners, focused on syntax. Lessons are short, with short skill tests at the end of each lesson.
+Made for beginners, focused on syntax. Lessons are short, with short skill tests at the end of each lesson. We recommend starting with their JavaScript course, "JavaScript Algorithms and Data Structures" Certification as a foundation for building on BSV. In time, their "Responsive Web Design" and "Front End Libraries" Certifications are also very useful for front-end work, while the "APIs and Microservices" Certification is useful for understanding back-end concerns.
 https://www.freecodecamp.org/
 
 w3schools.com
-Made for beginners, focused on syntax. Like freecodecamp.org, lessons are short, with short skills tests at the end of each lesson.
+Made for beginners, focused on syntax and front-end JavaScript development. Like freecodecamp.org, lessons are short, with short skills tests at the end of each lesson.
 https://www.w3schools.com/js/
 
 ### Video Courses:
