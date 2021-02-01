@@ -68,27 +68,27 @@ For the time being, the following resources are great starting points, and we wi
 
 ### Lessons:
 freecodecamp.org  
-Made for beginners, focused on syntax. Lessons are short, with short skill tests at the end of each lesson. We recommend starting with their JavaScript course, "JavaScript Algorithms and Data Structures" Certification as a foundation for building on BSV. In time, their "Responsive Web Design" and "Front End Libraries" Certifications are also very useful for front-end work, while the "APIs and Microservices" Certification is useful for understanding back-end concerns.
+Made for beginners, focused on syntax. Lessons are short, with short skill tests at the end of each lesson. We recommend starting with their JavaScript course, "JavaScript Algorithms and Data Structures" Certification as a foundation for building on BSV. In time, their "Responsive Web Design" and "Front End Libraries" Certifications are also very useful for front-end work, while the "APIs and Microservices" Certification is useful for understanding back-end concerns.  
 https://www.freecodecamp.org/
 
 w3schools.com  
-Made for beginners, focused on syntax and front-end JavaScript development. Like freecodecamp.org, lessons are short, with short skills tests at the end of each lesson. While w3schools lessons are high quality, they do assume a background knowledge in HTML and CSS. If you do not have this background knowledge, we recommend starting with freecodecamp.org instead.
+Made for beginners, focused on syntax and front-end JavaScript development. Like freecodecamp.org, lessons are short, with short skills tests at the end of each lesson. While w3schools lessons are high quality, they do assume a background knowledge in HTML and CSS. If you do not have this background knowledge, we recommend starting with freecodecamp.org instead.  
 https://www.w3schools.com/js/
 
 ### Video Courses:
 JavaScript30  
-A series of short video tutorials to build 30 small projects in the browser. Great once you know the basic syntax of JavaScript and are starting to work on basic web applications on the front-end.
+A series of short video tutorials to build 30 small projects in the browser. Great once you know the basic syntax of JavaScript and are starting to work on basic web applications on the front-end.  
 https://javascript30.com/
 
 Code! Programming with p5.js  
-Made for beginners, focused on JavaScript syntax. Consists of short videos, and is built around programming with the p5.js library.
+Made for beginners, focused on JavaScript syntax. Consists of short videos, and is built around programming with the p5.js library.  
 https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA
 
 ### Reference materials:
 Exploring JS  
-Assumes prior programming knowledge. A great reference tool from a different perspective for understanding JavaScript syntax, and advancing your knowledge of the language.
+Assumes prior programming knowledge. A great reference tool from a different perspective for understanding JavaScript syntax, and advancing your knowledge of the language.  
 https://exploringjs.com/
 
 Egghead.io  
-Many short reference videos for specific topics, spanning topics across computer programming. Not generally helpful for learning JavaScript syntax.
+Many short reference videos for specific topics, spanning topics across computer programming. Not generally helpful for learning JavaScript syntax.  
 https://egghead.io/
