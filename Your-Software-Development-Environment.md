@@ -17,9 +17,26 @@ This is a great video to help you get familiar with using Repl.it: [YouTube - In
 While the above video focuses on Python programming, the important thing is using the Repl.it tools. For our purposes in the [Building on BSV Learning Path](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/The-Building-on-BSV-Learning-Path), you will tend to use Node.js, and HTML/CSS/JS environments rather than a Python environment.
 
 ## Your Local Development Environment
+At a certain point, you will need to run your own local development environment in order to continue progressing along your learning and building path.
 
-### Windows
+Hopefully by this time you have enough knowledge of programming and working with the computer to make an educated decision about what tools you want to use in your local environment, and what languages you want to prepare your system to run.
 
-### Mac
+We generally recommend that you use a few specific tools in your local environment, but if you wish to use different tools, or to configure your tools and system differently than we suggest here, we won't think any less of you. It's your system, and it's your decision. Just be sure to make an informed decision.
 
-### Linux
+Our recommended tools are:
+* VSCode
+* Node.js
+* Git
+
+[List to be expanded/changed]
+
+### Installing on Windows
+[Install guide for Windows]
+
+### Installing on Mac
+[Install guide for Mac]
+
+### Installing on Linux
+If you are using Linux to run your development environment, it's likely you won't need this guide in the first place. However, just in case, the following process should get you up and running in the following distros:
+* [List compatible distros]
+[Install guide for Linux]
