@@ -29,6 +29,8 @@ In many cases, it is best to just follow along with the lesson even if you donâ€
 * [Loops](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#loops)
 * [Classes](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#classes)
 
+We also provide additional [helpful resources](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#helpful-resources) at the end of the document.
+
 ### What is programming?
 
 
