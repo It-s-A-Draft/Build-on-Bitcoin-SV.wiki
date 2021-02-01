@@ -1,11 +1,11 @@
-# [Introduction]
+## [Introduction]
 
-# For Beginners -- Repl.it
+## For Beginners -- Repl.it
 
-# Your Local Development Environment
+## Your Local Development Environment
 
-## Windows
+### Windows
 
-## Mac
+### Mac
 
-## Linux
+### Linux
