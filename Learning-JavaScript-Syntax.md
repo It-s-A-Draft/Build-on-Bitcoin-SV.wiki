@@ -32,7 +32,10 @@ In many cases, it is best to just follow along with the lesson even if you donâ€
 We also provide additional [helpful resources](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#helpful-resources) at the end of the document.
 
 ### What is programming?
+From the Wikipedia article on [Computer Programming](https://en.wikipedia.org/wiki/Computer_programming):
+> Computer programming is the process of designing and building an executable computer program to accomplish a specific computing result or to perform a specific task.
 
+Put more simply, programming is writing a set of instructions for a computer to perform automatically. JavaScript, the primary focus of our efforts, is a programming language used in web browsers and to make web pages (aka the "front-end") more interactive and "app-like" and on web servers to orchestrate how a web site functions (the "back-end").
 
 ### JavaScript Statements
 
@@ -85,3 +88,15 @@ https://www.w3schools.com/js/
 Code! Programming with p5.js  
 Made for beginners, focused on JavaScript syntax. Consists of short videos, and is built around programming with the p5.js library.  
 https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA
+
+Introduction to JavaScript for Developers
+This series if made for programmers with some experience but who may not be familiar with the syntax and object model of JavaScript.
+https://www.youtube.com/playlist?list=PLqq-6Pq4lTTYFJxC9NLJ7dSTI5Z1WWB6K
+
+JavaScript Scopes and Closures in Depth
+A follow-up series to "Introduction to JavaScript for Developers", concentrating on the concepts of scopes and closures in the JavaScript environment. Advanced.
+https://www.youtube.com/playlist?list=PLqq-6Pq4lTTZ_LyvzfrndUOkIvOF4y-_c
+
+JavaScript Objects and Prototypes in Depth
+Another follow-up series to "Introduction to JavaScript for Developers", this time going into more details about how JavaScript objects work and how they differ from other languages.
+https://www.youtube.com/playlist?list=PLqq-6Pq4lTTaflXUL0v3TSm86nodn0c_u
