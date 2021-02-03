@@ -40,9 +40,16 @@ Put more simply, programming is writing a set of instructions for a computer to 
 ### JavaScript Statements and Expressions
 Statements and expressions are the basic building blocks of a program. An expression is a syntactic unit that represents something in the program, like a person's age (a number), or their user name (a string of text). Generally speaking an expression is something in a program that can be reduced down to a value. A statement on the other hand is a syntactic construct that tells the program to perform an action, like "Write to a file" or "add two numbers and save the sum to a variable". Statements will generally contain expressions within them, but not always.
 
-An easier way to think of statements and expressions: A statement DOES something, while an expression IS something.
+An easier way to think of statements and expressions: A statement DOES something, while an expression IS something. Let's look at a simple example to illustrate this:
 
-Once you gain familiarity with JavaScript syntax these concepts should become clearer.
+```javascript
+sum = 2 + 3;
+sum;
+```
+
+The first line of code adds two numbers (2 and 3) and assigns the answer (using the = operator) to the variable `sum`. This makes it a statement, specifically because of the assignment operation that takes place. The `2 + 3` on the right side of the = operator is an expression (within the statement) because it evaluates to (or expresses) a THING. In this case it expresses `5`. The second line is also an expression that evaluates to `5`, although it's not very useful in this program because we're not doing anything with it yet!
+
+Don't worry if you don't yet know what a variable or an operator is, they'll be explained later in this document. Once you gain familiarity with JavaScript syntax these concepts should become much clearer.
 
 ### Comments
 Almost all programming languages provide a syntax to allow programmers to mark parts of source code files to be ignored during program execution. This is useful for embedding notes and documentation within a program's source code. Often overlooked when writing code, comments can provide provide a great deal of value to the original programmer (who may not remember why they wrote the code certain way) or to other programmers who wish to use the your code in their own projects. Comment can also be used to temporarily remove lines of code from a program without actually deleting them.
