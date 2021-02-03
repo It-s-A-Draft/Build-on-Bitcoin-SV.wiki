@@ -37,11 +37,38 @@ From the Wikipedia article on [Computer Programming](https://en.wikipedia.org/wi
 
 Put more simply, programming is writing a set of instructions for a computer to perform automatically. JavaScript, the primary focus of our efforts, is a programming language used in web browsers and to make web pages (aka the "front-end") more interactive and "app-like" and on web servers to orchestrate how a web site functions (the "back-end").
 
-### JavaScript Statements
+### JavaScript Statements and Expressions
+Statements and expressions are the basic building blocks of a program. An expression is a syntactic unit that represents something in the program, like a person's age (a number), or their user name (a string of text). Generally speaking an expression is something in a program that can be reduced down to a value. A statement on the other hand is a syntactic construct that tells the program to perform an action, like "Write to a file" or "add two numbers and save the sum to a variable". Statements will generally contain expressions within them, but not always.
 
+An easier way to think of statements and expressions: A statement DOES something, while an expression IS something.
+
+Once you gain familiarity with JavaScript syntax these concepts should become clearer.
 
 ### Comments
+Almost all programming languages provide a syntax to allow programmers to mark parts of source code files to be ignored during program execution. This is useful for embedding notes and documentation within a program's source code. Often overlooked when writing code, comments can provide provide a great deal of value to the original programmer (who may not remember why they wrote the code certain way) or to other programmers who wish to use the your code in their own projects. Comment can also be used to temporarily remove lines of code from a program without actually deleting them.
 
+In JavaScript comments come in two variety: single-line and multi-line. Single-line comments are begin with two slashes `//`. The remainder of the line is ignored when executing the program. Examples:
+
+```javascript
+sum = 1 + 2; // Adding two numbers and storing them to the sum variable
+
+// this entire line is a comment
+```
+Multi-line comments are useful when you have more than a few lines to comment and you don't want to put a double slash in front of every line. Use `/*` to begin a multi-line comment, and `*/` to end it. Everything between those two tokens will be ignored when the program executes. Examples:
+
+```javascript
+/* This is a good place to document what
+   my program does. I might also keep a log of changes
+   to the code as I fix errors. */
+
+// comment out some lines of code until later
+var websiteName = "Github";
+/*
+var day = "Tuesday";
+var age = 30;
+var pi = 3.14159; // I hope this is close enough
+*/
+```
 
 ### Variables
 
