@@ -52,6 +52,8 @@ sum;
 
 The first line of code adds two numbers (2 and 3) and assigns the answer (using the = operator) to the variable `sum`. This makes it a statement, specifically because of the assignment operation that takes place. The `2 + 3` on the right side of the = operator is an expression (within the statement) because it evaluates to (or expresses) a THING. In this case it expresses `5`. The second line is also an expression that evaluates to `5`, although it's not very useful in this program because we're not doing anything with it yet!
 
+Take note that each statement in JavaScript (and other languages modeled off of C/C++ syntax) ends with a semicolon (;). Multi-line statements are possible, and encouraged, if the statement is too long to comfortably fit on one line of text.
+
 Don't worry if you don't yet know what a variable or an operator is, they'll be explained later in this document. Once you gain familiarity with JavaScript syntax these concepts should become much clearer.
 
 ### Comments
@@ -80,8 +82,30 @@ var pi = 3.14159; // I hope this is close enough
 */
 ```
 
-### Variables
+### Variables, Constants, & Literals
+The programs you write don't just represent instructions to be carried out by a computer, they also represent the data used by those instructions. Variables and constants are labels (such as `name`, `amount`, or `PI`) in a program to represent, or point to, that data wherever it is stored in computer memory. Variables can change their value many times while a program is running, making them extremely useful for storing the result of expressions. Constants are similar, but once they are created and assigned an initial value they cannot be changed, otherwise the program will result in an error. This is by design - you wouldn't want to change the value of PI accidentally while your program is running. Literals are actual values written into the source code, such as the integer `5`, the decimal number `3.14159`, or the text string `"A Tale of Two Cities"`.
 
+Example of declaring a variable and then assigning a value:
+```javascript
+var heightInches; // heightInches evaluates to UNDEFINED
+heightInches = 6.0; // Now it evaluates to 6.0
+```
+The first line uses the `var` keyword to tell the interpreter that you're creating a new variable. Following the keyword is the name of the variable. It doesn't have a value associated with it yet. In fact if you were to evaluate the expression `heightInches` the JavaScript interpretor would tell you that it is UNDEFINED. The second line of code is an assignment statement. The equals (=) sign tells the program to store the literal decimal value `6.0` into the `heightInches` variable. Evaluating it now would give you back that same value.
+
+You can also initialize a variable at the same time that you declare it:
+```javaScript
+var favoriteColor = "blue";
+var shoeSize = 8;
+```
+Here two variables were declared and initialized at the same time.
+
+You're pretty free to choose whatever name you want for variables, except it can't start with a number (0-9) or be a JavsScript keyword. If the name is a compound word, capitalizing the first letter of each word after the first makes for easier reading.
+
+JavaScript is what is known as a "loosely typed" language, meaning that variables are not restricted to only holding values of a particular type, such as integers, decimal number, or strings. You can assign an integer to a variable in one statement, and then assign a string to it on the very next line of code.
+```javaScript
+var favoriteNumber = 7;
+favoriteNumber = "seven";
+```
 
 ### Basic Operations
 
@@ -99,6 +123,9 @@ var pi = 3.14159; // I hope this is close enough
 
 
 ### Conditionals — If, Else, Else if
+
+
+### Switch Statements
 
 
 ### Objects
