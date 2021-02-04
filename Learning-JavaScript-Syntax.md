@@ -37,9 +37,9 @@ From the Wikipedia article on [Computer Programming](https://en.wikipedia.org/wi
 
 Put more simply, programming is writing a set of instructions for a computer to perform automatically. JavaScript, the primary focus of our efforts, is a programming language used in web browsers and to make web pages (aka the "front-end") more interactive and "app-like" and on web servers to orchestrate how a web site functions (the "back-end").
 
-For more information, here are some great beginner friendly videos to help you get grounded as you begin learning to program:
-[Youtube - What is programming? - The Coding Train](https://www.youtube.com/watch?v=AImF__7FyzM)
-[Youtube - Computational Thinking & Scratch - Intro to Computer Science - Harvard's CS50 (2018)](https://youtu.be/F0WoVEr0-44?list=PLWKjhJtqVAbmGw5fN5BQlwuug-8bDmabi)
+For more information, here are some great beginner friendly videos to help you get grounded as you begin learning to program:  
+[Youtube - What is programming? - The Coding Train](https://www.youtube.com/watch?v=AImF__7FyzM) - 11:08  
+[Youtube - Computational Thinking & Scratch - Intro to Computer Science - Harvard's CS50 (2018)](https://youtu.be/F0WoVEr0-44?list=PLWKjhJtqVAbmGw5fN5BQlwuug-8bDmabi) - 1:10:34
 
 ### JavaScript Statements and Expressions
 Statements and expressions are the basic building blocks of a program. An expression is a syntactic unit that represents something in the program, like a person's age (a number), or their user name (a string of text). Generally speaking an expression is something in a program that can be reduced down to a value. A statement on the other hand is a syntactic construct that tells the program to perform an action, like "Write to a file" or "add two numbers and save the sum to a variable". Statements will generally contain expressions within them, but not always.
