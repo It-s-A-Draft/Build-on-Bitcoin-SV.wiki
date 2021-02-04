@@ -54,14 +54,14 @@ Again, this learning path is a starting point. It doesn't have to be "the best,"
 * [Testing Your Code](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Testing-Your-Code) [WIP - initial]
 * [A Better Development Environment](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/A-Better-Software-Development-Environment) [WIP - initial]
 * [Simple Web Applications](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Simple-Web-Applications) [WIP - initial]
-* [NodeJS](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/NodeJS---Server-Side-JavaScript)
-* [Express](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/The-Express-Web-Framework) 
-* [Databases]() 
-* [Front-end Frameworks]() 
+* [NodeJS](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/NodeJS---Server-Side-JavaScript) [WIP - initial]
+* [Express](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/The-Express-Web-Framework) [WIP - initial]
+* [Databases]() [To be created]
+* [Front-end Frameworks]() [To be created]
 * [Building on Bitcoin](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Integrating-BSV-Into-Your-Application) [WIP]
-* [Designing an Application]() 
-* [Building With a Team]() 
-* [Next Steps...]()
+* [Designing an Application]() [To be created]
+* [Building With a Team]() [To be created]
+* [Next Steps...]() [To be created]
 
 Each milestone deserves to be broken down into their own learning paths, with resources dedicated to skills that comprise each major milestone. In time, we hope to release such materials.
 
