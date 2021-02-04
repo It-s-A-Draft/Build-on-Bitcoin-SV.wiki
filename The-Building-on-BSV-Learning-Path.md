@@ -49,7 +49,7 @@ Below is a series of learning milestones to be able to build a full application 
 
 Again, this learning path is a starting point. It doesn't have to be "the best," it just has to be good enough.
 
-* [Your First Development Environment](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Your-Software-Development-Environment) [WIP]
+* [Your First Development Environment](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Your-First-Software-Development-Environment) [WIP]
 * [Learning JavaScript Syntax](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax) [WIP]
 * Testing Your Code 
 * [A Better Development Environment](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/A-Better-Software-Development-Environment) [WIP - initial]
