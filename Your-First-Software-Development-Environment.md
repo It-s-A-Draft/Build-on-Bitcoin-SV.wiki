@@ -12,10 +12,9 @@ In using Repl.it, you will interact with the computer in a way that teaches you 
 
 The only thing missing is a trench coat and sunglasses. We leave that up to you to obtain and wear as you see fit.
 
+## Getting Started on Repl.it
 This is a great video to help you get familiar with using Repl.it: [YouTube - Introduction to Repl.it](https://www.youtube.com/watch?v=SDlrhS8O3kI)
 
 While the above video focuses on Python programming, the important thing is using the Repl.it tools. For our purposes in the [Building on BSV Learning Path](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/The-Building-on-BSV-Learning-Path), you will tend to use Node.js, and HTML/CSS/JS environments rather than a Python environment.
-
-## Getting Started on Repl.it
 
 ## Multiplayer
