@@ -9,24 +9,26 @@ Hopefully by this time you have enough knowledge of programming and working with
 We generally recommend that you use a few specific tools in your local development environment, but if you wish to use different tools, or to configure your tools and system differently than we suggest here, we won't think any less of you. It's your system, and it's your decision. Just be sure to make an informed decision.
 
 Our recommended tools are:
-* VSCode
 * Node.js
 * Git
+* VSCode
 
 Additionally, we recommend that you use GitHub as your personal code repository as you get started.
 
 [List to be expanded/changed]
+## Installing Node
 
-### Installing on Windows
-[Install guide for Windows]
+### NVM - Mac, Linux
+[Install guide]
 
-### Installing on Mac
-[Install guide for Mac]
+### NVM-Windows - Windows
+[Install guide]
 
-### Installing on Linux
-If you are using Linux to run your development environment, it's likely you won't need this guide in the first place. However, just in case, the following process should get you up and running in the following distros:
-* [List compatible distros]
-[Install guide for Linux]
+## Installing Git
+[Install guide]
+
+## Installing VS Code
+[Install guide]
 
 ## Using GitHub for Version Control
 [Insert GitHub guide here]
