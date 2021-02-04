@@ -58,7 +58,7 @@ Again, this learning path is a starting point. It doesn't have to be "the best,"
 * Express 
 * Databases 
 * Front-end Frameworks 
-* [Integrating BSV Into Your Application](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Integrating-BSV-Into-Your-Application) [WIP]
+* [Building on Bitcoin](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Integrating-BSV-Into-Your-Application) [WIP]
 * Designing an Application 
 * Building With a Team 
 * Next Steps...
