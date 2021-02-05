@@ -153,10 +153,11 @@ firstName = "George";
 lastName = "Washington";
 fullName = firstName + " " + lastName; // fullName now equals "George Washington"
 ```
-You can also concatenate a string and a number using the `+` operator. JavaScript will first coerce the number into a string representation and then concatenate. The numerical expression must be on the right of the operator for this to work.
+You can also concatenate a string and a number using the `+` operator. JavaScript will first coerce the number into a string representation and then concatenate.
 ```javaScript
 street = "Route " + 66; // street now equals "Route 66"
 age = "3" + 3; // age now equals "33"
+points = 9 + "9"; // points now equals "99"
 ```
 
 #### Subtraction
