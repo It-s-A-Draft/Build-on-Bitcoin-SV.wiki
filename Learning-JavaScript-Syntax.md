@@ -102,9 +102,10 @@ You can also initialize a variable at the same time that you declare it:
 var favoriteColor = "blue";
 var shoeSize = 8;
 ```
-Here two variables were declared and initialized at the same time.
+Here two variables were declared and initialized at the same time. The string `"blue"` and the integer `8` are both literals in this code.
 
-You're pretty free to choose whatever name you want for variables, except it can't start with a number (0-9) or be a JavsScript keyword. If the name is a compound word, capitalizing the first letter of each word after the first makes for easier reading.
+You're fairly free to choose whatever name you want for variables, except it can't start with a number (0-9) or be a JavaScript keyword. If the name is a compound word, capitalizing the first letter of each word after the first makes for easier reading - this style is sometimes referred to as "camel case".
+
 
 JavaScript is what is known as a "loosely typed" language, meaning that variables are not restricted to only holding values of a particular type, such as integers, decimal number, or strings. You can assign an integer to a variable in one statement, and then assign a string to it on the very next line of code.
 ```javaScript
