@@ -104,14 +104,25 @@ var shoeSize = 8;
 ```
 Here two variables were declared and initialized at the same time. The string `"blue"` and the integer `8` are both literals in this code.
 
-You're fairly free to choose whatever name you want for variables, except it can't start with a number (0-9) or be a JavaScript keyword. If the name is a compound word, capitalizing the first letter of each word after the first makes for easier reading - this style is sometimes referred to as "camel case".
+You're fairly free to choose whatever name you want for variables, but there are some rules you will have to follow:
+* Names can contains letters, numbers, the underscore characters ('_'), and dollars signs ('$').
+* They must begin with a letter, underscore, or dollar sign - names cannot start with numbers.
+* Names cannot be a JavaScript keywords.
 
+Variable names ARE case sensitive, so the variable `Address` is different from the variable `address`. If you want to use a compound word as a variable name (`walletaddress` for example), capitalizing the first letter of each word after the first makes for easier reading (`walletAddress`) - this style is sometimes referred to as "camel case".
 
-JavaScript is what is known as a "loosely typed" language, meaning that variables are not restricted to only holding values of a particular type, such as integers, decimal number, or strings. You can assign an integer to a variable in one statement, and then assign a string to it on the very next line of code.
+JavaScript is a "loosely typed" language, meaning that variables are not restricted to only holding values of a particular type, such as integers, decimal number, or strings. You can assign an integer to a variable in one statement, and then assign a string to it on the very next line of code.
 ```javaScript
 var favoriteNumber = 7;
 favoriteNumber = "seven";
 ```
+Constants are like variables except that their value can't change once they're declared and initialized. Use the `const` keyword to create them:
+```javaScript
+const GRAVITY = 9.8; // meters/sec^2
+const PI = 3.14159;
+PI = 3.14; // Error! Can't change a constant.
+```
+A common practice is to CAPITALIZE the names of constants so that it's clear that they are constant values when they're used in expressions elsewhere in your JavaScript code.
 
 ### Basic Operations
 
