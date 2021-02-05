@@ -125,7 +125,47 @@ PI = 3.14; // Error! Can't change a constant.
 A common practice is to CAPITALIZE the names of constants so that it's clear that they are constant values when they're used in expressions elsewhere in your JavaScript code.
 
 ### Basic Operations
+We'll begin the basic operations by looking at the assignment operator and the four basic arithmetic operators for addition, subtraction, multiplication, and division.
 
+#### Assignment
+The assignment operator `=` evaluates the expression on the right side and stores it in the variable on the left.
+```javaScript
+var heightInFeet;
+var heightInInches;
+heightInFeet = 5.9; // heightInFeet now contains the value 5.9
+heightInInches = heightInFeet * 12.0; // heightInInches now contains the value 70.8
+```
+The expression on the left side of the assignment operator MUST be a variable, with exception that it can be a constant being initialized. The right side expression can be any valid combination of variables, constants, and literals.
+```javaScript
+6 = 7; // Error! You can't assign to a literal
+const MILES_TO_KM = 1.609;
+MILES_TO_KM = 1.61; // Error! This is a constant.
+```
+#### Addition
+The addition operator `+` sums the two numerical expressions on either side. No surprises here.
+```javaScript
+a = 3 + 5; // a now equals 8
+b = 2.3 + 1.1; // b now equals 3.4
+```
+The addition operator can also be used to concatenate strings.
+```javaScript
+firstName = "George";
+lastName = "Washington";
+fullName = firstName + " " + lastName; // fullName now equals "George Washington"
+```
+You can also concatenate a string and a number using the `+` operator. JavaScript will first coerce the number into a string representation and then concatenate. The numerical expression must be on the right of the operator for this to work.
+```javaScript
+street = "Route " + 66; // street now equals "Route 66"
+age = "3" + 3; // age now equals "33"
+```
+
+#### Subtraction
+#### Multiplication
+#### Division
+
+#### Modulus
+#### Exponentiation
+#### Increment and Decrement
 
 ### Strings
 
