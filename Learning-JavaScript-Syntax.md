@@ -16,9 +16,9 @@ Many resources will also assume knowledge about certain milestones out of the or
 In many cases, it is best to just follow along with the lesson even if you don’t understand what is being done to establish "hooks" that you can later connect with as you learn more about programming and JavaScript syntax.
 
 * [What is Programming?](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#what-is-programming)
-* [JavaScript Statements](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#javascript-statements)
+* [JavaScript Statements and Expressions](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#javascript-statements-and-expressions)
 * [Comments](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#comments)
-* [Variables](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#variables)
+* [Variables, Constants, and Literals](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#variables-constants-and-literals)
 * [Basic Operations](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#basic-operations)
 * [Strings](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#strings)
 * [Arrays](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#arrays)
@@ -87,7 +87,7 @@ var pi = 3.14159; // I hope this is close enough
 */
 ```
 
-### Variables, Constants, & Literals
+### Variables, Constants, and Literals
 The programs you write don't just represent instructions to be carried out by a computer, they also represent the data used by those instructions. Variables and constants are labels (such as `name`, `amount`, or `PI`) in a program to represent, or point to, that data wherever it is stored in computer memory. Variables can change their value many times while a program is running, making them extremely useful for storing the result of expressions. Constants are similar, but once they are created and assigned an initial value they cannot be changed, otherwise the program will result in an error. This is by design - you wouldn't want to change the value of PI accidentally while your program is running. Literals are actual values written into the source code, such as the integer `5`, the decimal number `3.14159`, or the text string `"A Tale of Two Cities"`.
 
 Example of declaring a variable and then assigning a value:
