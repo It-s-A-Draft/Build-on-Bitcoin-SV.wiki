@@ -127,7 +127,7 @@ A common practice is to CAPITALIZE the names of constants so that it's clear tha
 ### Basic Operations
 We'll begin the basic operations by looking at the assignment operator and the four basic arithmetic operators for addition, subtraction, multiplication, and division.
 
-#### Assignment
+#### **Assignment**
 The assignment operator `=` evaluates the expression on the right side and stores it in the variable on the left.
 ```javaScript
 var heightInFeet;
@@ -141,8 +141,12 @@ The expression on the left side of the assignment operator MUST be a variable, w
 const MILES_TO_KM = 1.609;
 MILES_TO_KM = 1.61; // Error! This is a constant.
 ```
-#### Addition
-The addition operator `+` sums the two numerical expressions (or operands) on either side. No surprises here.
+
+***
+
+#### **Addition**
+The addition operator `+` sums the two numerical expressions (or operands) on either side. No surprises here. Addition is commutative so `a + b` is the same as `b + a`.
+
 ```javaScript
 a = 3 + 5; // a now equals 8
 b = 2.3 + 1.1; // b now equals 3.4
@@ -160,7 +164,9 @@ age = "3" + 3; // age now equals "33"
 points = 9 + "9"; // points now equals "99"
 ```
 
-#### Subtraction
+***
+
+#### **Subtraction**
 The subtraction operator `-` subtracts the operand on the right from the operand on the left, just like you would expect. Unlike the `+` operator, it doesn't work on string operands UNLESS they can be coerced into a numerical value, otherwise it will return the special value `NaN` which stands for "Not a Number" and is JavaScript's way of telling you that you used a non-numerical value when a numerical one was needed.
 
 ```javaScript
@@ -171,12 +177,57 @@ bankBalance = bankBalance - "pizza"; // JavaScript isn't that smart! Now your ba
 ```
 Note that the `bankBalance` variable appears on both sides of the `=` operator in several of the above lines. The expression on the right side is evaluated using the current value of `bankBalance`, then `bankBalance` is updated with that value, which is used in subsequent expressions using that variable. Later on we'll see an easier way to write those last three lines that involves a lot less typing.
 
-#### Multiplication
+***
+
+#### **Multiplication**
+JavaScript uses the asterisk `*` as the multiplication operator. It will multiply the two operands on either side together, and since multiplication is commutative it doesn't matter which operand is on which side.
+
+```javaScript
+priceEach = 2.50;
+numberSold = 20;
+netIncome = priceEach * numberSold; // netIncome equals 50.0
+netIncome = numberSold * priceEach;
+```
+You can't use the `*` operator with strings, at least not in JavaScript.
+
+***
+
 #### Division
+The division operator `/` divides the operand on the left (the dividend) by the operand on the right (the divisor) and returns the quotient (as a decimal if there is any remainder). You can also think of the left operand as the numerator and the right operand as the denominator in a fraction. 
+
+```javaScript
+numberOfDiners = 5;
+totalTip = 27.0;
+tipPerDiner = totalTip / numberOfDiners; // tipPerDiner equals 5.4
+```
+
+***
 
 #### Modulus
+The modulus operator `%` is closely related to the `/` operator. It performs a [modulo operation](https://blog.mattclemente.com/2019/07/12/modulus-operator-modulo-operation.html), dividing the dividend by the divisor and returning the remainder as a whole number.
+
+```javaScript
+totalEggs = 75;
+leftOverEggs = totalEggs % 12; // equals 3, since 12 * 6 equals 72
+wholeDozens = (totalEggs - leftOverEggs) / 12; // equals (75 - 3) / 12
+```
+The last line of code demonstrates grouping sub-expressions using parentheses to control the order of mathematical operations. We'll cover those topics in more details in a later section.
+
+***
+
 #### Exponentiation
+
+***
+
 #### Increment and Decrement
+
+***
+
+#### More Assignment Operators
+
+***
+
+#### Operator Precedence and Grouping
 
 ### Strings
 
