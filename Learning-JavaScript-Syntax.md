@@ -142,7 +142,7 @@ const MILES_TO_KM = 1.609;
 MILES_TO_KM = 1.61; // Error! This is a constant.
 ```
 #### Addition
-The addition operator `+` sums the two numerical expressions on either side. No surprises here.
+The addition operator `+` sums the two numerical expressions (or operands) on either side. No surprises here.
 ```javaScript
 a = 3 + 5; // a now equals 8
 b = 2.3 + 1.1; // b now equals 3.4
@@ -161,6 +161,16 @@ points = 9 + "9"; // points now equals "99"
 ```
 
 #### Subtraction
+The subtraction operator `-` subtracts the operand on the right from the operand on the left, just like you would expect. Unlike the `+` operator, it doesn't work on string operands UNLESS they can be coerced into a numerical value, otherwise it will return the special value `NaN` which stands for "Not a Number" and is JavaScript's way of telling you that you used a non-numerical value when a numerical one was needed.
+
+```javaScript
+bankBalance = 100.0; // payday!
+bankBalance = bankBalance - 20.0; // dinner with friends, bankBalance now equals 80.0
+bankBalance = bankBalance - "10.0"; // this works! bankBalance now equals 70.0
+bankBalance = bankBalance - "pizza"; // JavaScript isn't that smart! Now your balance is NaN
+```
+Note that the `bankBalance` variable appears on both sides of the `=` operator in several of the above lines. The expression on the right side is evaluated using the current value of `bankBalance`, then `bankBalance` is updated with that value, which is used in subsequent expressions using that variable. Later on we'll see an easier way to write those last three lines that involves a lot less typing.
+
 #### Multiplication
 #### Division
 
