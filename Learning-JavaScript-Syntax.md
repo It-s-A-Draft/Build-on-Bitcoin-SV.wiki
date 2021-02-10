@@ -159,6 +159,8 @@ firstName = "George";
 lastName = "Washington";
 fullName = firstName + " " + lastName; // fullName now equals "George Washington"
 ```
+Deep down in their hearts, Booleans are really just numbers used to represent TRUE and FALSE, so feel free to use them in mathematical expressions if you really want. `true` is coerced to the numerical value `1` and `false` is coerced to `0`.
+
 You can also concatenate a string and a number using the `+` operator. JavaScript will first coerce the number into a string representation and then concatenate.
 ```javaScript
 street = "Route " + 66; // street now equals "Route 66"
@@ -218,6 +220,14 @@ The last line of code demonstrates grouping sub-expressions using parentheses to
 ***
 
 #### Exponentiation
+The exponentiation operator `**` is very powerful. It raises the operand on the left (the base) to the power of the operand on the right (the exponent).
+```javaScript
+var a = 2**3;   // equivalent to 2 * 2 * 2, or 8
+var b = 9**0.5; // equivalent to square root of 9, or 3
+var c = 4**-2;  // equivalent to 1 / (4**2) or 0.0625
+var d = 1234567**0; // equals 1
+```
+See [here](https://mathinsight.org/exponentiation_basic_rules) for an overview of the rules of exponentiation.
 
 ***
 
