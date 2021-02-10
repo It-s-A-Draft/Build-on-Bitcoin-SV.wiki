@@ -116,6 +116,8 @@ JavaScript is a "loosely typed" language, meaning that variables are not restric
 var favoriteNumber = 7;
 favoriteNumber = "seven";
 ```
+So far these examples have used two common types found in JavaScript - `number` and `string`. A third type you should know about is the `boolean`. Booleans are a type that represent either TRUE or FALSE and are commonly used in boolean expressions - in fact every boolean expression must evaluate to either the JavaScript value `true` or the value `false`. We'll cover these types of expressions later when we look at boolean operators.
+
 Constants are like variables except that their value can't change once they're declared and initialized. Use the `const` keyword to create them:
 ```javaScript
 const GRAVITY = 9.8; // meters/sec^2
