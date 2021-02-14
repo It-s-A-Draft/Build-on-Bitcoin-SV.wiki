@@ -94,8 +94,11 @@ Example of declaring a variable and then assigning a value:
 ```javascript
 var heightInches; // heightInches evaluates to UNDEFINED
 heightInches = 6.0; // Now it evaluates to 6.0
+var colorwhite = 0xffffff;
 ```
 The first line uses the `var` keyword to tell the interpreter that you're creating a new variable. Following the keyword is the name of the variable. It doesn't have a value associated with it yet. In fact if you were to evaluate the expression `heightInches` the JavaScript interpretor would tell you that it is UNDEFINED. The second line of code is an assignment statement. The equals (=) sign tells the program to store the literal decimal value `6.0` into the `heightInches` variable. Evaluating it now would give you back that same value.
+
+Note that numerical literals can be written in either base-10, or in base-16 (hexadecimal) by prepending "0x" to the literal. This way the literal value `10` is 10 while the literal `0x10` is 16.
 
 You can also initialize a variable at the same time that you declare it:
 ```javaScript
@@ -301,6 +304,27 @@ Operator | Example | Equivalent to
 Note that `x += 1;` is equivalent to `x++;`, however only `x++` can be used in a larger expression.
 
 ***
+#### Boolean Operators
+Up until now, all of the operators used in expressions have been used to for arithmetic (leaving aside the alternate use of the `+` operator to append strings). There is another set of operators used for creating and evaluating Boolean expressions. All Booleans expressions have to evaluate to either `true` or `false`, by definition.
+
+Operator | Name | Example Expression | Explanation
+---------|------|--------------------|------------
+< | Less Than | a < b | Evaluates to `true` if a is less than b, otherwise it's `false`. 'Less than' means numerically less than, if a and b are numerical values. If they are strings, then a string comparison is performed on the two operands. If one operand is a string and the other a number, then `<` always evaluates to `false`. Boolean operands will themselves be coerced to integers (`true` is 1 and `false` is 0) before evaluating.
+<= | Less Than or Equal To | a <= b | Same as above, but also `true` if the operands are equal.
+&gt; | Greater Than | a > b | Evaluates to `true` if a is greater than b, otherwise it's `false`. The same rules about operator type apply.
+&gt;= | Greater Than or Equal To | a >= b | Same as above, but also `true' if a equals b.
+== | Equal | a == b | Evaluates to `true` only if a equals b
+!= | Not Equal | a != b | Evaluates to `true` only if a does not equal b
+=== | Identity | a === b | TBD
+!== | Non-Identity | a !== b | TBD
+&& | Boolean AND | a && b | Evaluates to `true` if both the left and right operands evaluate to `true`, otherwise `false`. Using this operator with non-Boolean operands won't be covered here.
+&#124;&#124; | Boolean OR | a &#124;&#124; b | Evaluates to `false` if both the left and right operands evaluate to `false`. If at least one of them is `true` then this operator evaluates to `true` as well.
+
+EXAMPLES GO HERE
+
+#### Ternary Operator
+
+#### Bitwise Operators
 
 #### Operator Precedence and Grouping
 
