@@ -150,22 +150,24 @@ MILES_TO_KM = 1.61; // Error! This is a constant.
 The addition operator `+` sums the two numerical expressions (or operands) on either side. No surprises here. Addition is commutative so `a + b` is the same as `b + a`.
 
 ```javaScript
-a = 3 + 5; // a now equals 8
-b = 2.3 + 1.1; // b now equals 3.4
+var a = 3 + 5; // a now equals 8
+var b = 2.3 + 1.1; // b now equals 3.4
+var c = 5;
+c = c + 1; // now c equals 6
 ```
 The addition operator can also be used to concatenate strings.
 ```javaScript
-firstName = "George";
-lastName = "Washington";
+var firstName = "George";
+var lastName = "Washington";
 fullName = firstName + " " + lastName; // fullName now equals "George Washington"
 ```
 Deep down in their hearts, Booleans are really just numbers used to represent TRUE and FALSE, so feel free to use them in mathematical expressions if you really want. `true` is coerced to the numerical value `1` and `false` is coerced to `0`.
 
 You can also concatenate a string and a number using the `+` operator. JavaScript will first coerce the number into a string representation and then concatenate.
 ```javaScript
-street = "Route " + 66; // street now equals "Route 66"
-age = "3" + 3; // age now equals "33"
-points = 9 + "9"; // points now equals "99"
+var street = "Route " + 66; // street now equals "Route 66"
+var age = "3" + 3; // age now equals "33"
+var points = 9 + "9"; // points now equals "99"
 ```
 
 ***
@@ -174,10 +176,12 @@ points = 9 + "9"; // points now equals "99"
 The subtraction operator `-` subtracts the operand on the right from the operand on the left, just like you would expect. Unlike the `+` operator, it doesn't work on string operands UNLESS they can be coerced into a numerical value, otherwise it will return the special value `NaN` which stands for "Not a Number" and is JavaScript's way of telling you that you used a non-numerical value when a numerical one was needed.
 
 ```javaScript
-bankBalance = 100.0; // payday!
+var bankBalance = 100.0; // payday!
 bankBalance = bankBalance - 20.0; // dinner with friends, bankBalance now equals 80.0
 bankBalance = bankBalance - "10.0"; // this works! bankBalance now equals 70.0
 bankBalance = bankBalance - "pizza"; // JavaScript isn't that smart! Now your balance is NaN
+var cookies = 12;
+cookies = cookies - 1; // I needed a snack
 ```
 Note that the `bankBalance` variable appears on both sides of the `=` operator in several of the above lines. The expression on the right side is evaluated using the current value of `bankBalance`, then `bankBalance` is updated with that value, which is used in subsequent expressions using that variable. Later on we'll see an easier way to write those last three lines that involves a lot less typing.
 
@@ -187,9 +191,9 @@ Note that the `bankBalance` variable appears on both sides of the `=` operator i
 JavaScript uses the asterisk `*` as the multiplication operator. It will multiply the two operands on either side together, and since multiplication is commutative it doesn't matter which operand is on which side.
 
 ```javaScript
-priceEach = 2.50;
-numberSold = 20;
-netIncome = priceEach * numberSold; // netIncome equals 50.0
+var priceEach = 2.50;
+var numberSold = 20;
+var netIncome = priceEach * numberSold; // netIncome equals 50.0
 netIncome = numberSold * priceEach;
 ```
 You can't use the `*` operator with strings, at least not in JavaScript.
@@ -200,9 +204,9 @@ You can't use the `*` operator with strings, at least not in JavaScript.
 The division operator `/` divides the operand on the left (the dividend) by the operand on the right (the divisor) and returns the quotient (as a decimal if there is any remainder). You can also think of the left operand as the numerator and the right operand as the denominator in a fraction. 
 
 ```javaScript
-numberOfDiners = 5;
-totalTip = 27.0;
-tipPerDiner = totalTip / numberOfDiners; // tipPerDiner equals 5.4
+var numberOfDiners = 5;
+var totalTip = 27.0;
+var tipPerDiner = totalTip / numberOfDiners; // tipPerDiner equals 5.4
 ```
 
 ***
@@ -211,9 +215,9 @@ tipPerDiner = totalTip / numberOfDiners; // tipPerDiner equals 5.4
 The modulus operator `%` is closely related to the `/` operator. It performs a [modulo operation](https://blog.mattclemente.com/2019/07/12/modulus-operator-modulo-operation.html), dividing the dividend by the divisor and returning the remainder as a whole number.
 
 ```javaScript
-totalEggs = 75;
-leftOverEggs = totalEggs % 12; // equals 3, since 12 * 6 equals 72
-wholeDozens = (totalEggs - leftOverEggs) / 12; // equals (75 - 3) / 12
+var totalEggs = 75;
+var leftOverEggs = totalEggs % 12; // equals 3, since 12 * 6 equals 72
+var wholeDozens = (totalEggs - leftOverEggs) / 12; // equals (75 - 3) / 12
 ```
 The last line of code demonstrates grouping sub-expressions using parentheses to control the order of mathematical operations. We'll cover those topics in more details in a later section.
 
@@ -232,10 +236,69 @@ See [here](https://mathinsight.org/exponentiation_basic_rules) for an overview o
 ***
 
 #### Increment and Decrement
+Often when writing software you will need to increment (add 1) or decrement (subtract 1) a numerical variable, especially when utilizing arrays and loops in your code. We'll cover those topics later in this guide, but it will help to know the increment `++` and decrement `--` operators beforehand.
+
+You've already seen how to increment and decrement using the `+` and `-` combined with assignment `=`:
+
+```javaScript
+var counter = 0;
+counter = counter + 1; // counter now equals 1
+var piecesleft = 5;
+piecesleft = piecesleft - 1; // piecesleft now equals 4
+```
+
+Using `++` and `--`, the above code can be rewritten:
+
+```javaScript
+var counter = 0;
+counter++; // add 1 to the current value of counter and assign that sum back to it
+var piecesleft = 5;
+piecesleft--; // subtract 1 from the current value of piecesleft and assign the new value back to it
+```
+That's a lot less typing! The increment and decrement operators can also be used in more complex expressions. We'll look at some examples in a moment but first you need to know that there are postfix and prefix versions of each of these operators:
+
+```javaScript
+var a = 0;
+a++; // postfix version. a equals 1 now
+++a; // prefix version. a equals 2 now
+a--; // back down to 1
+--a; // the circle of life
+```
+The difference between the postfix and prefix versions is in when the variable is evaluated for the larger expression. The prefix versions increment the variable and then evaluate its new value. The postfix versions evaluate the old value first, then increment the variable. These examples should clarify:
+
+```javaScript
+var a = 5;
+
+var b = 10 + a++; // b equals 15, and a is incremented to 6
+/* The above line is equivalent to the following lines:
+var b = 10 + a;
+a = a + 1;
+*/
+
+var c = 20 + --a; // a is decremented to 5, and c equals 25
+/* The above line is equivalent to the following lines:
+a = a - 1;
+var c = 20 + a;
+```
+
+Increment and decrement also work on decimal values, however it's more common to seem them used with variables counting integer values.
 
 ***
 
 #### More Assignment Operators
+
+In addition to the regular assignment `=`, there are several others to simplify operating on a variable:
+
+Operator | Example | Equivalent to
+---------|---------|--------------
++= | `x += 2;` | `x = x + 2;`
+-= | `x -= 2;` | `x = x - 2;`
+*= | `x *= 2;` | `x = x * 2;`
+/= | `x /= 2;` | `x = x / 2;`
+%= | `x %= 2;` | `x = x % 2;`
+**= | ` x **= 2;` | `x = x ** 2;`
+
+Note that `x += 1;` is equivalent to `x++;`, however only `x++` can be used in a larger expression.
 
 ***
 
