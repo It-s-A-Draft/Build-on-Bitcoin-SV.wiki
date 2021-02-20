@@ -222,17 +222,35 @@ var totalEggs = 75;
 var leftOverEggs = totalEggs % 12; // equals 3, since 12 * 6 equals 72
 var wholeDozens = (totalEggs - leftOverEggs) / 12; // equals (75 - 3) / 12
 ```
-The last line of code demonstrates grouping sub-expressions using parentheses to control the order of mathematical operations. We'll cover those topics in more details in a later section.
+##### An Aside on Operator Prededence
+
+The last line of code in the previous example demonstrates multiple operators in a single expression, and grouping sub-expressions using parentheses to control the order of evaluation. In the example above, the assignment operator is at the lowest precedence, so it's executed last - this makes sense because JavaScript has to finish computing what value that's going to be assigned. The next step up in precedence, from the example, is `-`. The `-` and `+` operators are at the same precedence, so in an expression such as `2 + 6 - 3.5 + 0.1` the operators would be evaluated left-to-right. Higher in precedence are the `*`, `/`, and `%` operators. In the expression `5 * 6 + 2 / 0.5`, JavaScript would first evaluate the higher precedence operators left-to-right. JavaScript would first evaluate `5 * 6` (30) and then `2 / 0.5` (4), then execute the lower precedence `+` operator to evaluate `30 + 4` to give the final answer of 34. But what if you wanted to multiply `5` by `6 + 2` and then divide that by `0.5`? That's where the parenthesis, also known as the grouping operator, is used. It has the highest precedence, instructing JavaScript to evaluate the expression inside of it before evaluating anything outside. Parenthesis can be nested - the deepest nested one is evaluated first, then the next deepest, etc.
+
+Example:
+```JavaScript
+var x = 1 + 2 * 3 - 4 / 5; // equals 1 + 6 - 0.8, or 6.2
+// use parenthesis to override default operator precedence 
+var y = (1 + 2) * (3 - 4) / 5; // equals 3 * -1 / 5, or -0.6
+// nested parenthesis
+var z = (1 + (2 * (3 - 4))) / 5;
+// z = (1 + (2 * (-1))) / 5
+// z = (1 + (-2)) / 5
+// z = -1 / 5
+// z = -0.2
+```
+
+Refer to [this Mozilla.org document](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence#tabled) for a full operator precedence list.
 
 ***
 
 #### Exponentiation
-The exponentiation operator `**` is very powerful. It raises the operand on the left (the base) to the power of the operand on the right (the exponent).
+The exponentiation operator `**` is very powerful, and has a higher precedence than `*` and `/`. It raises the operand on the left (the base) to the power of the operand on the right (the exponent).
 ```javaScript
 var a = 2**3;   // equivalent to 2 * 2 * 2, or 8
 var b = 9**0.5; // equivalent to square root of 9, or 3
 var c = 4**-2;  // equivalent to 1 / (4**2) or 0.0625
 var d = 1234567**0; // equals 1
+var e = 6 * 3**2; // equals 54
 ```
 See [here](https://mathinsight.org/exponentiation_basic_rules) for an overview of the rules of exponentiation.
 
@@ -282,9 +300,14 @@ var c = 20 + --a; // a is decremented to 5, and c equals 25
 /* The above line is equivalent to the following lines:
 a = a - 1;
 var c = 20 + a;
-```
 
-Increment and decrement also work on decimal values, however it's more common to seem them used with variables counting integer values.
+// operator precedence
+var exp = 2;
+var answer = 5**exp++; // answer equals 25, and exp is now 3;
+```
+As demonstrated by the last example above, the increment and decrement operators have a higher precedence than `**`, as well as `*`, `/`, `+`, and `-`.
+
+Note: Increment and decrement also work on decimal values, however it's more common to seem them used with variables counting integer values.
 
 ***
 
@@ -325,8 +348,6 @@ EXAMPLES GO HERE
 #### Ternary Operator
 
 #### Bitwise Operators
-
-#### Operator Precedence and Grouping
 
 ### Strings
 
