@@ -23,7 +23,6 @@ In many cases, it is best to just follow along with the lesson even if you don�
 * [Strings](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#strings)
 * [Arrays](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#arrays)
 * [Functions](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#functions)
-* [Comparison Operations](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#comparison-operations)
 * [Conditionals — If, Else, Else if](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#conditionals--if-else-else-if)
 * [Objects](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#objects)
 * [Loops](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#loops)
@@ -358,9 +357,6 @@ EXAMPLES GO HERE
 ### Functions
 
 
-### Comparison Operations
-
-
 ### Conditionals — If, Else, Else if
 
 
@@ -377,6 +373,14 @@ EXAMPLES GO HERE
 
 
 ## Helpful Resources
+### References:
+Mozilla.org  
+An all round good JavaScript reference as well as source of tutorials.  
+https://developer.mozilla.org/en-US/docs/Web/JavaScript
+
+w3schools.com  
+A JavaScript searchable function reference.  
+https://www.w3schools.com/JSREF/jsref_reference.asp
 
 ### Self-directed Lessons:
 freecodecamp.org  
