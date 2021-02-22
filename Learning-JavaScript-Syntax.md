@@ -20,11 +20,11 @@ In many cases, it is best to just follow along with the lesson even if you don�
 * [Comments](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#comments)
 * [Variables, Constants, and Literals](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#variables-constants-and-literals)
 * [Basic Operations](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#basic-operations)
-* [Strings](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#strings)
-* [Arrays](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#arrays)
 * [Functions](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#functions)
-* [Conditionals — If, Else, Else if](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#conditionals--if-else-else-if)
 * [Objects](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#objects)
+* [Arrays](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#arrays)
+* [Strings](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#strings)
+* [Conditionals — If, Else, Else if](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#conditionals--if-else-else-if)
 * [Loops](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#loops)
 * [Classes](https://github.com/It-s-A-Draft/Build-on-Bitcoin-SV/wiki/Learning-JavaScript-Syntax#classes)
 
@@ -348,22 +348,18 @@ EXAMPLES GO HERE
 
 #### Bitwise Operators
 
-### Strings
+### Functions
 
+### Objects
 
 ### Arrays
 
-
-### Functions
-
+### Strings
 
 ### Conditionals — If, Else, Else if
 
 
 ### Switch Statements
-
-
-### Objects
 
 
 ### Loops
