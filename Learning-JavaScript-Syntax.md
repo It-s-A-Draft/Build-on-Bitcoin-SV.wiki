@@ -358,7 +358,7 @@ var myboolean = (a - b)  < (c / d)  && (a + b)  != (c * d);
 A note about operator precedence: the equality/inequality comparison operators `==`, `!=`, `===`, and `!==` have a lower precedence than the greater than/less than operators `<`, `>`, `<=`, and `>=`, which themselves have a lower precedence than the arithmetic operators. In the example above parenthesis were used to group the mathematical expressions for readability, not change the order of evaluation.
 
 #### Ternary Operator
-The ternary operator (aka the conditional operator) `?:` is used to evaluate between two values based on a Boolean expression. The general form is &lt;boolean expression&gt; `?` &lt;true value&gt; `:` &lt;false value&gt;. The boolean expression is first evaluated; if it's `true` then the whole conditional operator evaluates to the <true value> expression. If false it evaluates to <false value>.
+The ternary operator (aka the conditional operator) `?:` is used to evaluate between two values based on a Boolean expression. The general form is &lt;boolean expression&gt; `?` &lt;true value&gt; `:` &lt;false value&gt;. The boolean expression is first evaluated; if it's `true` then the whole conditional operator evaluates to the &lt;true value&gt; expression. If `false` it evaluates to &lt;false value&gt;.
 
 ```JavaScript
 var waterTemperature = 40; // Fahrenheit
