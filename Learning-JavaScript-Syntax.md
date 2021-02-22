@@ -93,11 +93,12 @@ Example of declaring a variable and then assigning a value:
 ```javascript
 var heightInches; // heightInches evaluates to UNDEFINED
 heightInches = 6.0; // Now it evaluates to 6.0
-var colorwhite = 0xffffff;
+var binaryNumber = 0b01001110; // binary representation of 78
+var colorwhite = 0xffffff; // hexadecimal representation of 16777215
 ```
 The first line uses the `var` keyword to tell the interpreter that you're creating a new variable. Following the keyword is the name of the variable. It doesn't have a value associated with it yet. In fact if you were to evaluate the expression `heightInches` the JavaScript interpretor would tell you that it is UNDEFINED. The second line of code is an assignment statement. The equals (=) sign tells the program to store the literal decimal value `6.0` into the `heightInches` variable. Evaluating it now would give you back that same value.
 
-Note that numerical literals can be written in either base-10, or in base-16 (hexadecimal) by prepending "0x" to the literal. This way the literal value `10` is 10 while the literal `0x10` is 16.
+Note that numerical literals can be written in either base-10, base-2 (binary) or in base-16 (hexadecimal, often just called "hex") by prepending "0b" or "0x" to the literal. This way the literal value `10` is 10 while the literal `0b1101` is 13 and `0x10` is 16. For more information on binary and hexadecimal numbers, refer to [this page](http://www.steves-internet-guide.com/binary-numbers-explained/).
 
 You can also initialize a variable at the same time that you declare it:
 ```javaScript
