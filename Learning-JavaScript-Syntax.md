@@ -355,7 +355,7 @@ var myboolean = (a - b)  < (c / d)  && (a + b)  != (c * d);
 //                             true && true
 // Therefore myboolean equals true
 ```
-A note about operator precedence: the equality/inequality comparison operators `==`, `!=`, `===`, and `!==` have a lower precedence than the greater than/less than `<`, `>`, `<=`, and `>=`, which themselves have a lower precedence than the arithmetic operators. In the example above parenthesis were used to group the mathematical expressions for readability, not change the order of evaluation.
+A note about operator precedence: the equality/inequality comparison operators `==`, `!=`, `===`, and `!==` have a lower precedence than the greater than/less than operators `<`, `>`, `<=`, and `>=`, which themselves have a lower precedence than the arithmetic operators. In the example above parenthesis were used to group the mathematical expressions for readability, not change the order of evaluation.
 
 #### Ternary Operator
 
