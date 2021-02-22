@@ -335,14 +335,27 @@ Operator | Name | Example Expression | Explanation
 <= | Less Than or Equal To | a <= b | Same as above, but also `true` if the operands are equal.
 &gt; | Greater Than | a > b | Evaluates to `true` if a is greater than b, otherwise it's `false`. The same rules about operator type apply.
 &gt;= | Greater Than or Equal To | a >= b | Same as above, but also `true' if a equals b.
-== | Equal | a == b | Evaluates to `true` only if a equals b
-!= | Not Equal | a != b | Evaluates to `true` only if a does not equal b
-=== | Identity | a === b | TBD
-!== | Non-Identity | a !== b | TBD
+== | Equal | a == b | Evaluates to `true` only if a equals b. This comparison is "lenient" in that it will perform a type conversion, for example to compare the literal `2` to the string `"2"`. An empty string or one that can't convert to a numerical type will be converted to `0`.
+!= | Not Equal | a != b | The inverse of `==`, i.e. evaluates to `true` only if a does not equal b
+=== | Identity | a === b | This is the strict equality operator. No type conversion will be performed, therefore `2 === "2"` evaluates to false.
+!== | Non-Identity | a !== b | The inverse of `===`. Evaluates `true` if a and b are not equal.
 && | Boolean AND | a && b | Evaluates to `true` if both the left and right operands evaluate to `true`, otherwise `false`. Using this operator with non-Boolean operands won't be covered here.
 &#124;&#124; | Boolean OR | a &#124;&#124; b | Evaluates to `false` if both the left and right operands evaluate to `false`. If at least one of them is `true` then this operator evaluates to `true` as well.
 
-EXAMPLES GO HERE
+Boolean operators can be combined with themselves and mathematical operators to create more complex expressions:
+```JavaScript
+var a = 10;
+var b = 7;
+var c = 12;
+var d = 3;
+
+var myboolean = (a - b)  < (c / d)  && (a + b)  != (c * d);
+//              (10 - 7) < (12 / 3) && (10 + 7) != (12 * 3)
+//              (3)      < (4)      && (17)     != (36)
+//                             true && true
+// Therefore myboolean equals true
+```
+A note about operator precedence: the equality/inequality comparison operators `==`, `!=`, `===`, and `!==` have a lower precedence than the greater than/less than `<`, `>`, `<=`, and `>=`, which themselves have a lower precedence than the arithmetic operators. In the example above parenthesis were used to group the mathematical expressions for readability, not change the order of evaluation.
 
 #### Ternary Operator
 
